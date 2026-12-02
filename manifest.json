@@ -1,0 +1,7 @@
+{
+  "name": "ArmaCraft",
+  "version": "1.0.0",
+  "minecraft": "1.20.1",
+  "loader": "Forge",
+  "files": []
+}
