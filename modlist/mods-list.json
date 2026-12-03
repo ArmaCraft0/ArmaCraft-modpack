@@ -1,1 +1,318 @@
+[
+    {
+        "name":  "architectury-9.2.14-forge-1.20.1.jar",
+        "size":  580602,
+        "sha256":  "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+    },
+    {
+        "name":  "ashvehicle-1.20.1-4.6-8.9.jar",
+        "size":  18695193,
+        "sha256":  "8d2c84729e891c0f77620c7e38f11f36e5a423aa6d8c42e12839461ba30e9e7f"
+    },
+    {
+        "name":  "betterfoliage-5.0.2.jar",
+        "size":  396130,
+        "sha256":  "4e2f4ee22aac4252be0973e828949d4cffde712591f1c067939a3a9f321d3134"
+    },
+    {
+        "name":  "BetterPingDisplay-1.20.1-1.1.jar",
+        "size":  15889,
+        "sha256":  "055e30e18e836f41879093e9e60842019d529a0205a6fa0c05e607a3cc9815db"
+    },
+    {
+        "name":  "BlockBlocker-forge-1.20.1-1.8.2.jar",
+        "size":  13219,
+        "sha256":  "b37803b6ad69c600e9a3fb70f8c8e4528939b25e4dafb52c7a8645e3702c9782"
+    },
+    {
+        "name":  "blockfall-1.0.0.jar",
+        "size":  3294,
+        "sha256":  "052b6cf130b6ff4e559e32a940ec259271e45c330a860dc475e6cc878eeb1d1a"
+    },
+    {
+        "name":  "Bookshelf-Forge-1.20.1-20.2.15.jar",
+        "size":  343925,
+        "sha256":  "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67"
+    },
+    {
+        "name":  "CAPS_Awims-Tactical-Equipment-v3.0.1-1.20.1.jar",
+        "size":  13977441,
+        "sha256":  "63e6b453995c9d15dbdf44d46fbc8b0797efe9a33fdb2a07afa3d22f91d0227b"
+    },
+    {
+        "name":  "chamber_clarity-3.0.0-1.20.1.jar",
+        "size":  11125,
+        "sha256":  "f68e78488f3731d27451ecd23d9d756d1777607b2f29dd835932f5842ce042c6"
+    },
+    {
+        "name":  "chunksfadein-forge-3.0.22-1.20.jar",
+        "size":  596563,
+        "sha256":  "d0b086ea98118bcf6f3015bdaebc81e1c0d0413579e69fefe8b46a2698f99ad7"
+    },
+    {
+        "name":  "cloth-config-11.1.136-forge-1.20.1.jar",
+        "size":  1181413,
+        "sha256":  "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+    },
+    {
+        "name":  "CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+        "size":  1144128,
+        "sha256":  "3565ddea132785a044ddfca670610a870c976e52d47a957d0a5f1db78563d046"
+    },
+    {
+        "name":  "cruor-forge-1.20.1-0.1.1-BETA.jar",
+        "size":  741668,
+        "sha256":  "684688e413e41168b3ac60ca45e7dab89a10ce8b9ef13ec714d6d83d78129f79"
+    },
+    {
+        "name":  "curios-forge-5.14.1-1.20.1.jar",
+        "size":  398066,
+        "sha256":  "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+    },
+    {
+        "name":  "disablef5-1.2 (1).jar",
+        "size":  13147,
+        "sha256":  "9c4893711db681d744da073314f1f975689de0a6bd11ac88baeaa56f7f7bb09a"
+    },
+    {
+        "name":  "doomsday_decoration-1.1.3-forge-1.20.1.jar",
+        "size":  9658884,
+        "sha256":  "2572f9e0ce97cce8ff6f3f207ad164e3da8cb8b45f6658705943af176f39cc63"
+    },
+    {
+        "name":  "embeddium-0.3.31+mc1.20.1.jar",
+        "size":  1320675,
+        "sha256":  "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+    },
+    {
+        "name":  "explosionparticles-1.0.0.jar",
+        "size":  423052,
+        "sha256":  "37a2172829c30ae5ddd29870d48f474b7b2a2348c1fe42844dea8df6e07155c7"
+    },
+    {
+        "name":  "fcp-1.2.1.jar",
+        "size":  56127403,
+        "sha256":  "bf28ec2b31f3ffe18b7af0622d761775b99fab884882fcdb59c99ba77857c424"
+    },
+    {
+        "name":  "FirstAid-1.2.6-DefibrillatorOnly-Forge-1.20.1.jar",
+        "size":  881195,
+        "sha256":  "cc90fa560912775b0a81f2b721eb732421fcc3a241fc9c2ae1391623147c3e0b"
+    },
+    {
+        "name":  "flags_that_represent-10.4.0-forge-1.20.1.jar",
+        "size":  54420798,
+        "sha256":  "15cfe405cb3069d71bf8449dfb865aca2632fa58c98ee1a9e10d6cc78a8e51e8"
+    },
+    {
+        "name":  "FPV To Minecraft Beta-V1.1.7-Bugfix-2 .jar",
+        "size":  6352617,
+        "sha256":  "2c1c8109595106812c3b4ec19f627994875486131f3adff1c8a54feb38bb0d49"
+    },
+    {
+        "name":  "ftb-library-forge-2001.2.12 (2).jar",
+        "size":  780523,
+        "sha256":  "f09335944fff8ca3ef37a40e0b125ffb6707759ede258c73f9ce9bac61bfbf96"
+    },
+    {
+        "name":  "fzzy_config-0.7.6+1.20.1+forge.jar",
+        "size":  2374667,
+        "sha256":  "d39cd5d6b23b86468937e306776dc70faba900072c7e359ce9348d8a3c26982e"
+    },
+    {
+        "name":  "geckolib-forge-1.20.1-4.8.4.jar",
+        "size":  1038209,
+        "sha256":  "4518779a31b6c2abb92c98b5ad17ef3d60177df68626bfc86c44de2764913c2b"
+    },
+    {
+        "name":  "guccivuitton-1.20.1-0.2.2.jar",
+        "size":  1598544,
+        "sha256":  "9247e55f20acf8ec89af56d4ad45fcc8fe08bee9f7189421ef31835f3516bd57"
+    },
+    {
+        "name":  "Kiwi-1.20.1-Forge-11.10.2.jar",
+        "size":  1677323,
+        "sha256":  "cbe7664e7502c199526df0882bba4fa34157cb9a4f016ed0b975ed221940665d"
+    },
+    {
+        "name":  "kotlinforforge-4.12.0-all.jar",
+        "size":  7442998,
+        "sha256":  "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+    },
+    {
+        "name":  "lradd-1.20.1-0.3.0.jar",
+        "size":  42492650,
+        "sha256":  "4cf60b30e843ecd92b5ff05bcfa12a89754e7ad947b6d3ea8485eb340d5f1783"
+    },
+    {
+        "name":  "mm_armor-1.1.0-forge-1.20.1.jar",
+        "size":  19489868,
+        "sha256":  "f9e401dfafb11353b21d78aebae73564447ba164b86da43ecdd72137be67d8e9"
+    },
+    {
+        "name":  "mod_whitelist-1.1.0.jar",
+        "size":  37997,
+        "sha256":  "ec8b6b0b0c862864d35f6f9966d547997844f0a89afa17da521c624c56cf79de"
+    },
+    {
+        "name":  "MRU-1.0.4+1.20.1+forge.jar",
+        "size":  287393,
+        "sha256":  "520c07bceb8987c4bb355d32b495ae03e4f106553df47b1a9691a08420016fa2"
+    },
+    {
+        "name":  "mvp-1.0.0.jar",
+        "size":  702140,
+        "sha256":  "3ba14450668ca6eb0e36f92e7f410088d881bfb18e1bfa975f5ba27728e0fc9a"
+    },
+    {
+        "name":  "oculus-mc1.20.1-1.8.0.jar",
+        "size":  2851119,
+        "sha256":  "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+    },
+    {
+        "name":  "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+        "size":  188661,
+        "sha256":  "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+    },
+    {
+        "name":  "PassableFoliage-1.20.1-forge-8.2.1.jar",
+        "size":  30618,
+        "sha256":  "15c215f1782c21f1ee1295eae3a5e96386eefc790247f5f32bd74893b967ec14"
+    },
+    {
+        "name":  "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+        "size":  181437,
+        "sha256":  "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+    },
+    {
+        "name":  "PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
+        "size":  5298162,
+        "sha256":  "beeb560232c8ee691ea446d53194358902eed8ed38d198515906ac724bdde1fb"
+    },
+    {
+        "name":  "psac-1.0.0-1.20.1.jar",
+        "size":  19771,
+        "sha256":  "2348a9a49e6d5d59bb4d86b3155e3283de6253ce9c976e1be86c6d0f122094c5"
+    },
+    {
+        "name":  "ragdollified-forge-1.20.1-1.2.1-hotfix.jar",
+        "size":  1449206,
+        "sha256":  "1440b14b87e8919dde22087520b85011eca857bcc14d7de6bed49221cfe8e449"
+    },
+    {
+        "name":  "sbwradio-1.5.1.jar",
+        "size":  36153110,
+        "sha256":  "6f9b20ec238412d6a5b32ba7339d836e79668a6387c89fc3fb14f141c4974382"
+    },
+    {
+        "name":  "slab_topographic-1.5.jar",
+        "size":  78820,
+        "sha256":  "543d784d59c63bb29b0b37b1a56fb88cb72985dc1001680a03b8cd4f5134c264"
+    },
+    {
+        "name":  "snassets_particles-1.0.0.jar",
+        "size":  575459,
+        "sha256":  "09127b878e0eb68cf930a678e9771eb47599689ebc71f40afd5f92f20992a59a"
+    },
+    {
+        "name":  "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+        "size":  206984,
+        "sha256":  "1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108"
+    },
+    {
+        "name":  "specialblock-1.0.0-forge-1.20.1.jar",
+        "size":  642620,
+        "sha256":  "6b409a74a7302ac1858f4e0b2257cc2f206413fb6f884b913ac30b095491e6ed"
+    },
+    {
+        "name":  "spectacularmachines-1.0.3_FINAL.jar",
+        "size":  2348294,
+        "sha256":  "18da71d76f05092fac55b00004c1174d7ecc9d2e092c139bdebb9a8091cd05ab"
+    },
+    {
+        "name":  "starlight-1.1.2+forge.1cda73c.jar",
+        "size":  110583,
+        "sha256":  "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500"
+    },
+    {
+        "name":  "superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
+        "size":  31669146,
+        "sha256":  "9334f5ca245200e91821e2154b81e04564518daa29678733d3b56cf719ff5596"
+    },
+    {
+        "name":  "tacz-1.20.1-1.1.8-hotfix2.jar",
+        "size":  57472579,
+        "sha256":  "2cbb89f44333d2eb4e825d86d789ff119b272ff75184390b55bafd4f0e7f10c2"
+    },
+    {
+        "name":  "taczadditions-1.20.1-0.6.0-BETA.jar",
+        "size":  42071,
+        "sha256":  "eb74771262887d2a0265af46619f824c2ba48e756e7d7bb18cc6bf778b7166f4"
+    },
+    {
+        "name":  "taczlabs-1.20.1-1.1.5.jar",
+        "size":  259742,
+        "sha256":  "7e924d584d786fe67282b2d26fb687d62033e0eecd20ae2a540bbbe104b0d301"
+    },
+    {
+        "name":  "taczmagazines-forge-1.20.1-0.2.8-Beta.jar",
+        "size":  784323,
+        "sha256":  "1dd6fe47d4c198aba1715790c4b7440663486d221d21f43ceb8f9caa78ec2071"
+    },
+    {
+        "name":  "teamselect-1.0.0-forge-1.20.1.jar",
+        "size":  4757139,
+        "sha256":  "36c9709af181d568f2535a98620be9acbb9c4a262774cc3bbf4e0cc68152e429"
+    },
+    {
+        "name":  "vinconfig-0.0.4.5.jar",
+        "size":  31305564,
+        "sha256":  "c187a51e6de4f8fc49a08f26c3766f638ef7b2414db16ffd9381bb5c9ac758a6"
+    },
+    {
+        "name":  "voicechat-forge-1.20.1-2.6.12.jar",
+        "size":  4877232,
+        "sha256":  "9743c3c7e249f4be165129bb0a10ed813b6f832933d465bd32d0e1c6f1eae865"
+    },
+    {
+        "name":  "vvp-alpha-beta-1.20.1-0.2.1.jar",
+        "size":  26689077,
+        "sha256":  "97812efe94b661d2dc2c17dd599c2f05609c8d53744657d084f67ebbd07ad5e5"
+    },
+    {
+        "name":  "walkietalkie-forge-1.20.1-1.3.0.jar",
+        "size":  169451,
+        "sha256":  "4fdba55afc3b06eb7f646527437d1233a8f556ce3ad5712d8781f37525c7189b"
+    },
+    {
+        "name":  "warborn-1.20.1-2.3.3 (1).jar",
+        "size":  1703964,
+        "sha256":  "a3c7e837341d5101a64ffc3495c9688ab5ce3f110c819df1c33bce4cbdcff13f"
+    },
+    {
+        "name":  "warbornexplosives-0.1.jar",
+        "size":  2430477,
+        "sha256":  "ae366b975a40de8f5d1a84e8d52d72b76d2224cf6566dfe5f4c1753ca9ca9ff3"
+    },
+    {
+        "name":  "xaeroworldmap-forge-1.20.1-1.44.2.jar",
+        "size":  1421224,
+        "sha256":  "cc20a74887923eecf5b614ffbf5a58e6c749d98a657003bde4a77d04212dee0d"
+    },
+    {
+        "name":  "yet_another_config_lib_v3-3.6.61.20.1-forge.jar",
+        "size":  1105891,
+        "sha256":  "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
+    },
+    {
+        "name":  "zarith-forge-1.20.1-0.2.0.jar",
+        "size":  9159157,
+        "sha256":  "02b672e064a6d93b4fab241cb4f1cd4314e3f4bb6fdd3e3b13d6c611aa85a443"
+    },
+    {
+        "name":  "[SBW089]dragonrise_reforge-1.4.1.01-hotfix1.jar",
+        "size":  35287787,
+        "sha256":  "5370c17edf8eb204845fe73510a4a5043da89905c93fde38ef908a566df68c50"
+    }
+]
 
